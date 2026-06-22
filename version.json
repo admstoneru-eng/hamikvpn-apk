@@ -1,0 +1,7 @@
+{
+  "version_code": 2,
+  "version_name": "1.1",
+  "apk_url": "https://hamik.site/downloads/HamikVPN.apk",
+  "mandatory": false,
+  "notes": "Исправлен случайный выход из аккаунта. Добавлены: статистика подключения, выбор сервера, уведомление о статусе VPN."
+}
